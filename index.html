@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ERMES — Apps that solve real problems</title>
+<meta name="description" content="ERMES makes simple, private apps that solve real problems. No sign-up, no tracking — your data stays on your device.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💡</text></svg>">
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #2a2f45;
+    background: linear-gradient(160deg, #eef1ff 0%, #e7ecff 40%, #f4f0ff 100%);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 48px 22px 40px; }
+
+  /* Brand header */
+  .brand { text-align: center; }
+  .brand-emoji {
+    width: 78px; height: 78px; margin: 0 auto 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 40px;
+    background: linear-gradient(135deg, #5b6cff, #7a5bff);
+    border-radius: 22px;
+    box-shadow: 0 10px 26px rgba(91,108,255,0.30);
+  }
+  .brand-name {
+    font-size: 46px; font-weight: 800; letter-spacing: 3px; margin: 0;
+    background: linear-gradient(135deg, #5b6cff, #7a5bff);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .brand-tag { margin: 8px 0 0; font-size: 15px; color: #6a7088; font-weight: 600; }
+
+  /* Mission / why */
+  .mission {
+    margin: 30px 0 6px;
+    background: rgba(255,255,255,0.7);
+    border: 1px solid #d6dbf5;
+    border-radius: 18px;
+    padding: 20px 20px;
+    text-align: center;
+  }
+  .mission p { margin: 0; font-size: 15.5px; line-height: 1.55; color: #3a3f54; }
+  .mission .who { display: block; margin-top: 12px; font-size: 13px; color: #8a8fa3; }
+
+  /* Section title */
+  .section-title {
+    margin: 34px 0 14px; font-size: 13px; font-weight: 800;
+    letter-spacing: 1px; text-transform: uppercase; color: #5b6cff; text-align: center;
+  }
+
+  /* App cards */
+  .apps { display: flex; flex-direction: column; gap: 14px; }
+  .app-card {
+    display: flex; align-items: center; gap: 14px;
+    background: #fff; border: 1px solid #e0e4f5; border-radius: 18px;
+    padding: 16px 16px; text-decoration: none; color: inherit;
+    box-shadow: 0 6px 18px rgba(91,108,255,0.08);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .app-card:active { transform: scale(0.99); }
+  .app-icon {
+    flex: 0 0 auto; width: 56px; height: 56px; border-radius: 16px;
+    display: flex; align-items: center; justify-content: center; font-size: 30px;
+    background: linear-gradient(135deg, #5b6cff, #7a5bff);
+  }
+  .app-text { flex: 1 1 auto; min-width: 0; }
+  .app-title { font-size: 17px; font-weight: 800; margin: 0; }
+  .app-desc { font-size: 13.5px; color: #6a7088; margin: 3px 0 0; line-height: 1.4; }
+  .app-go { flex: 0 0 auto; color: #5b6cff; font-weight: 800; font-size: 20px; }
+
+  .soon {
+    text-align: center; font-size: 13px; color: #9499ad; margin: 16px 0 0;
+  }
+
+  /* Trust / privacy */
+  .privacy {
+    margin: 34px 0 0;
+    background: rgba(255,255,255,0.75);
+    border: 1px solid #d6dbf5; border-radius: 18px; padding: 20px;
+  }
+  .privacy-title { font-size: 14px; font-weight: 800; color: #5b6cff; margin: 0 0 6px; }
+  .privacy-line { font-size: 13.5px; color: #4a5068; line-height: 1.5; margin: 0 0 14px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #eef0fa; border: 1px solid #dfe3f6; border-radius: 12px;
+    padding: 7px 11px; font-size: 12.5px; font-weight: 700; color: #4a5068;
+  }
+
+  /* Contact / footer */
+  .footer { text-align: center; margin: 34px 0 0; }
+  .contact-btn {
+    display: inline-block; text-decoration: none;
+    background: #fff; color: #5b6cff; border: 1.5px solid #c7cdfb;
+    font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(91,108,255,0.12);
+  }
+  .contact-btn:active { transform: scale(0.98); }
+  .footer-note { margin: 16px 0 0; font-size: 12.5px; color: #8a8fa3; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="brand">
+      <div class="brand-emoji">💡</div>
+      <h1 class="brand-name">ERMES</h1>
+      <p class="brand-tag">Apps that solve real problems</p>
+    </div>
+
+    <div class="mission">
+      <p>"When I see a problem, I find a way to overcome it. Then I ask whether
+      it hurts others too — and if it does, I build the solution to help them."</p>
+      <span class="who">— Eugenio, the Idea Guy behind ERMES</span>
+    </div>
+
+    <div class="section-title">My Apps</div>
+
+    <div class="apps">
+      <a class="app-card" href="https://getermes.github.io/mowes/" target="_blank" rel="noopener">
+        <div class="app-icon">💪</div>
+        <div class="app-text">
+          <p class="app-title">MOWES</p>
+          <p class="app-desc">My Own Weekly Exercise Sheet — plan and track your workouts your way.</p>
+        </div>
+        <span class="app-go">→</span>
+      </a>
+
+      <a class="app-card" href="https://getermes.github.io/meds/" target="_blank" rel="noopener">
+        <div class="app-icon">💊</div>
+        <div class="app-text">
+          <p class="app-title">MEDS</p>
+          <p class="app-desc">Medication Tracker &amp; Record — keep your medicines and doses in order.</p>
+        </div>
+        <span class="app-go">→</span>
+      </a>
+    </div>
+
+    <p class="soon">More apps on the way. 🚀</p>
+
+    <div class="privacy">
+      <p class="privacy-title">🔒 Your privacy comes first</p>
+      <p class="privacy-line">No sign-up, no account, no email. Your data stays on your
+      phone — it's never sent anywhere. Free, and works offline.</p>
+      <div class="badges">
+        <span class="badge">🔒 Private</span>
+        <span class="badge">🛡️ Secure</span>
+        <span class="badge">🙂 Friendly</span>
+        <span class="badge">👆 Intuitive</span>
+        <span class="badge">✨ Unique</span>
+        <span class="badge">💡 Problem solver</span>
+      </div>
+    </div>
+
+    <div class="footer">
+      <a class="contact-btn" href="mailto:get.ermes00@gmail.com?subject=Hello%20ERMES">✉️ Contact ERMES</a>
+      <p class="footer-note">Made by Eugenio — the Idea Guy.<br>One person solving real problems, then sharing the fix with you.</p>
+    </div>
+
+  </div>
+</body>
+</html>
